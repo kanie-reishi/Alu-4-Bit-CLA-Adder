@@ -1,0 +1,342 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "graphic" (version "1.4"))
+(pin
+	(input)
+	(rect 632 152 800 168)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "Din[3..0]" (rect 5 0 48 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 632 216 800 232)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "Invert_Signal" (rect 5 0 70 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(output)
+	(rect 1688 512 1864 528)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "Dout[3..0]" (rect 90 0 139 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(symbol
+	(rect 1496 328 1544 392)
+	(text "XOR" (rect 0 1 10 21)(font "Arial" (font_size 6))(vertical))
+	(text "inst" (rect 37 3 49 20)(font "Arial" )(vertical))
+	(port
+		(pt 16 0)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 7 2 19 19)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 16 0)(pt 16 11))
+	)
+	(port
+		(pt 32 0)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 23 2 35 19)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 32 0)(pt 32 11))
+	)
+	(port
+		(pt 24 64)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 15 48 27 65)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 24 49)(pt 24 64))
+	)
+	(drawing
+		(line (pt 13 14)(pt 13 25))
+		(line (pt 36 14)(pt 36 25))
+		(arc (pt 19 7)(pt 29 7)(rect 8 -14 41 19))
+		(arc (pt 13 25)(pt 24 49)(rect 13 -6 76 57))
+		(arc (pt 24 49)(pt 35 25)(rect -27 -6 36 57))
+		(arc (pt 12 8)(pt 36 8)(rect 7 -21 42 14))
+	)
+	(flipy_rotate90)
+)
+(symbol
+	(rect 1392 328 1440 392)
+	(text "XOR" (rect 0 1 10 21)(font "Arial" (font_size 6))(vertical))
+	(text "inst2" (rect 37 3 49 26)(font "Arial" )(vertical))
+	(port
+		(pt 16 0)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 7 2 19 19)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 16 0)(pt 16 11))
+	)
+	(port
+		(pt 32 0)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 23 2 35 19)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 32 0)(pt 32 11))
+	)
+	(port
+		(pt 24 64)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 15 48 27 65)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 24 49)(pt 24 64))
+	)
+	(drawing
+		(line (pt 13 14)(pt 13 25))
+		(line (pt 36 14)(pt 36 25))
+		(arc (pt 19 7)(pt 29 7)(rect 8 -14 41 19))
+		(arc (pt 13 25)(pt 24 49)(rect 13 -6 76 57))
+		(arc (pt 24 49)(pt 35 25)(rect -27 -6 36 57))
+		(arc (pt 12 8)(pt 36 8)(rect 7 -21 42 14))
+	)
+	(flipy_rotate90)
+)
+(symbol
+	(rect 1288 328 1336 392)
+	(text "XOR" (rect 0 1 10 21)(font "Arial" (font_size 6))(vertical))
+	(text "inst3" (rect 37 3 49 26)(font "Arial" )(vertical))
+	(port
+		(pt 16 0)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 7 2 19 19)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 16 0)(pt 16 11))
+	)
+	(port
+		(pt 32 0)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 23 2 35 19)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 32 0)(pt 32 11))
+	)
+	(port
+		(pt 24 64)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 15 48 27 65)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 24 49)(pt 24 64))
+	)
+	(drawing
+		(line (pt 13 14)(pt 13 25))
+		(line (pt 36 14)(pt 36 25))
+		(arc (pt 19 7)(pt 29 7)(rect 8 -14 41 19))
+		(arc (pt 13 25)(pt 24 49)(rect 13 -6 76 57))
+		(arc (pt 24 49)(pt 35 25)(rect -27 -6 36 57))
+		(arc (pt 12 8)(pt 36 8)(rect 7 -21 42 14))
+	)
+	(flipy_rotate90)
+)
+(symbol
+	(rect 1192 328 1240 392)
+	(text "XOR" (rect 0 1 10 21)(font "Arial" (font_size 6))(vertical))
+	(text "inst4" (rect 37 3 49 26)(font "Arial" )(vertical))
+	(port
+		(pt 16 0)
+		(input)
+		(text "IN1" (rect 2 7 19 19)(font "Courier New" (bold))(invisible))
+		(text "IN1" (rect 7 2 19 19)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 16 0)(pt 16 11))
+	)
+	(port
+		(pt 32 0)
+		(input)
+		(text "IN2" (rect 2 23 19 35)(font "Courier New" (bold))(invisible))
+		(text "IN2" (rect 23 2 35 19)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 32 0)(pt 32 11))
+	)
+	(port
+		(pt 24 64)
+		(output)
+		(text "OUT" (rect 48 15 65 27)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 15 48 27 65)(font "Courier New" (bold))(vertical)(invisible))
+		(line (pt 24 49)(pt 24 64))
+	)
+	(drawing
+		(line (pt 13 14)(pt 13 25))
+		(line (pt 36 14)(pt 36 25))
+		(arc (pt 19 7)(pt 29 7)(rect 8 -14 41 19))
+		(arc (pt 13 25)(pt 24 49)(rect 13 -6 76 57))
+		(arc (pt 24 49)(pt 35 25)(rect -27 -6 36 57))
+		(arc (pt 12 8)(pt 36 8)(rect 7 -21 42 14))
+	)
+	(flipy_rotate90)
+)
+(connector
+	(pt 1208 224)
+	(pt 1208 328)
+)
+(connector
+	(pt 1304 224)
+	(pt 1304 328)
+)
+(connector
+	(pt 800 224)
+	(pt 1208 224)
+)
+(connector
+	(pt 1408 224)
+	(pt 1408 328)
+)
+(connector
+	(pt 1208 224)
+	(pt 1304 224)
+)
+(connector
+	(pt 1512 224)
+	(pt 1512 328)
+)
+(connector
+	(pt 1304 224)
+	(pt 1408 224)
+)
+(connector
+	(pt 1408 224)
+	(pt 1512 224)
+)
+(connector
+	(pt 1320 160)
+	(pt 1424 160)
+	(bus)
+)
+(connector
+	(pt 800 160)
+	(pt 1224 160)
+	(bus)
+)
+(connector
+	(pt 1224 160)
+	(pt 1320 160)
+	(bus)
+)
+(connector
+	(pt 1424 160)
+	(pt 1528 160)
+	(bus)
+)
+(connector
+	(pt 1528 160)
+	(pt 1624 160)
+	(bus)
+)
+(connector
+	(pt 776 520)
+	(pt 1216 520)
+	(bus)
+)
+(connector
+	(pt 1216 520)
+	(pt 1312 520)
+	(bus)
+)
+(connector
+	(pt 1312 520)
+	(pt 1416 520)
+	(bus)
+)
+(connector
+	(pt 1416 520)
+	(pt 1520 520)
+	(bus)
+)
+(connector
+	(pt 1520 520)
+	(pt 1688 520)
+	(bus)
+)
+(connector
+	(text "Din[0]" (rect 1512 293 1524 322)(font "Arial" )(vertical))
+	(pt 1528 328)
+	(pt 1528 160)
+)
+(connector
+	(text "Din[1]" (rect 1408 293 1420 322)(font "Arial" )(vertical))
+	(pt 1424 328)
+	(pt 1424 160)
+)
+(connector
+	(text "Din[2]" (rect 1304 293 1316 322)(font "Arial" )(vertical))
+	(pt 1320 328)
+	(pt 1320 160)
+)
+(connector
+	(text "Din[3]" (rect 1208 293 1220 322)(font "Arial" )(vertical))
+	(pt 1224 160)
+	(pt 1224 328)
+)
+(connector
+	(text "Dout[0]" (rect 1504 479 1516 515)(font "Arial" )(vertical))
+	(pt 1520 392)
+	(pt 1520 520)
+)
+(connector
+	(text "Dout[1]" (rect 1400 479 1412 515)(font "Arial" )(vertical))
+	(pt 1416 392)
+	(pt 1416 520)
+)
+(connector
+	(text "Dout[2]" (rect 1296 479 1308 515)(font "Arial" )(vertical))
+	(pt 1312 392)
+	(pt 1312 520)
+)
+(connector
+	(text "Dout[3]" (rect 1200 479 1212 515)(font "Arial" )(vertical))
+	(pt 1216 392)
+	(pt 1216 520)
+)
+(junction (pt 1208 224))
+(junction (pt 1304 224))
+(junction (pt 1408 224))
+(junction (pt 1320 160))
+(junction (pt 1424 160))
+(junction (pt 1224 160))
+(junction (pt 1528 160))
+(junction (pt 1216 520))
+(junction (pt 1312 520))
+(junction (pt 1416 520))
+(junction (pt 1520 520))

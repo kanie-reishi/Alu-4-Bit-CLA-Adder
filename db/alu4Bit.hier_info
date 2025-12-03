@@ -1,0 +1,440 @@
+|alu4Bit
+CarryFlag <= CLA_adder:inst2.CarryFlag
+AluControl[0] => CLA_adder:inst2.sign
+AluControl[0] => conditional_inverter:inst.Invert_Signal
+AluControl[0] => Selector:inst6.AluControl[0]
+AluControl[1] => Selector:inst6.AluControl[1]
+AluControl[2] => Selector:inst6.AluControl[2]
+A[0] => CLA_adder:inst2.A[0]
+A[0] => nand4bit:inst3.A[0]
+A[0] => or4bit:inst4.A[0]
+A[0] => xor4bit:inst5.A[0]
+A[1] => CLA_adder:inst2.A[1]
+A[1] => nand4bit:inst3.A[1]
+A[1] => or4bit:inst4.A[1]
+A[1] => xor4bit:inst5.A[1]
+A[2] => CLA_adder:inst2.A[2]
+A[2] => nand4bit:inst3.A[2]
+A[2] => or4bit:inst4.A[2]
+A[2] => xor4bit:inst5.A[2]
+A[3] => CLA_adder:inst2.A[3]
+A[3] => nand4bit:inst3.A[3]
+A[3] => or4bit:inst4.A[3]
+A[3] => xor4bit:inst5.A[3]
+B[0] => conditional_inverter:inst.Din[0]
+B[0] => nand4bit:inst3.B[0]
+B[0] => or4bit:inst4.B[0]
+B[0] => xor4bit:inst5.B[0]
+B[1] => conditional_inverter:inst.Din[1]
+B[1] => nand4bit:inst3.B[1]
+B[1] => or4bit:inst4.B[1]
+B[1] => xor4bit:inst5.B[1]
+B[2] => conditional_inverter:inst.Din[2]
+B[2] => nand4bit:inst3.B[2]
+B[2] => or4bit:inst4.B[2]
+B[2] => xor4bit:inst5.B[2]
+B[3] => conditional_inverter:inst.Din[3]
+B[3] => nand4bit:inst3.B[3]
+B[3] => or4bit:inst4.B[3]
+B[3] => xor4bit:inst5.B[3]
+AluResult[0] <= Selector:inst6.SelectorResult[0]
+AluResult[1] <= Selector:inst6.SelectorResult[1]
+AluResult[2] <= Selector:inst6.SelectorResult[2]
+AluResult[3] <= Selector:inst6.SelectorResult[3]
+
+
+|alu4Bit|CLA_adder:inst2
+CarryFlag <= Sum_generator:inst2.Cout
+sign => CLA_Logic:inst1.Cin
+A[0] => PG_generator:inst.A[0]
+A[1] => PG_generator:inst.A[1]
+A[2] => PG_generator:inst.A[2]
+A[3] => PG_generator:inst.A[3]
+B[0] => PG_generator:inst.B[0]
+B[1] => PG_generator:inst.B[1]
+B[2] => PG_generator:inst.B[2]
+B[3] => PG_generator:inst.B[3]
+S[0] <= Sum_generator:inst2.S[0]
+S[1] <= Sum_generator:inst2.S[1]
+S[2] <= Sum_generator:inst2.S[2]
+S[3] <= Sum_generator:inst2.S[3]
+
+
+|alu4Bit|CLA_adder:inst2|Sum_generator:inst2
+Cout <= C[4].DB_MAX_OUTPUT_PORT_TYPE
+C[0] => inst.IN0
+C[1] => inst2.IN0
+C[2] => inst3.IN0
+C[3] => inst4.IN0
+C[4] => Cout.DATAIN
+S[0] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+P[0] => inst.IN1
+P[1] => inst2.IN1
+P[2] => inst3.IN1
+P[3] => inst4.IN1
+
+
+|alu4Bit|CLA_adder:inst2|CLA_Logic:inst1
+C[0] <= Cin.DB_MAX_OUTPUT_PORT_TYPE
+C[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+C[2] <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+C[3] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+C[4] <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+Cin => inst1.IN0
+Cin => C[0].DATAIN
+G[0] => inst2.IN0
+G[0] => inst4.IN0
+G[1] => inst5.IN1
+G[1] => inst8.IN0
+G[2] => inst9.IN2
+G[2] => inst13.IN0
+G[3] => inst15.IN0
+P[0] => inst1.IN1
+P[1] => inst4.IN1
+P[1] => inst3.IN1
+P[2] => inst6.IN1
+P[2] => inst8.IN1
+P[2] => inst7.IN1
+P[3] => inst10.IN1
+P[3] => inst12.IN1
+P[3] => inst13.IN1
+P[3] => inst11.IN1
+
+
+|alu4Bit|CLA_adder:inst2|PG_generator:inst
+G[0] <= PG_generator_1bit:inst.G
+G[1] <= PG_generator_1bit:inst4.G
+G[2] <= PG_generator_1bit:inst5.G
+G[3] <= PG_generator_1bit:inst6.G
+A[0] => PG_generator_1bit:inst.A
+A[1] => PG_generator_1bit:inst4.A
+A[2] => PG_generator_1bit:inst5.A
+A[3] => PG_generator_1bit:inst6.A
+B[0] => PG_generator_1bit:inst.B
+B[1] => PG_generator_1bit:inst4.B
+B[2] => PG_generator_1bit:inst5.B
+B[3] => PG_generator_1bit:inst6.B
+P[0] <= PG_generator_1bit:inst.P
+P[1] <= PG_generator_1bit:inst4.P
+P[2] <= PG_generator_1bit:inst5.P
+P[3] <= PG_generator_1bit:inst6.P
+
+
+|alu4Bit|CLA_adder:inst2|PG_generator:inst|PG_generator_1bit:inst
+G <= inst.DB_MAX_OUTPUT_PORT_TYPE
+A => inst.IN0
+A => inst2.IN0
+B => inst.IN1
+B => inst2.IN1
+P <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|alu4Bit|CLA_adder:inst2|PG_generator:inst|PG_generator_1bit:inst4
+G <= inst.DB_MAX_OUTPUT_PORT_TYPE
+A => inst.IN0
+A => inst2.IN0
+B => inst.IN1
+B => inst2.IN1
+P <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|alu4Bit|CLA_adder:inst2|PG_generator:inst|PG_generator_1bit:inst5
+G <= inst.DB_MAX_OUTPUT_PORT_TYPE
+A => inst.IN0
+A => inst2.IN0
+B => inst.IN1
+B => inst2.IN1
+P <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|alu4Bit|CLA_adder:inst2|PG_generator:inst|PG_generator_1bit:inst6
+G <= inst.DB_MAX_OUTPUT_PORT_TYPE
+A => inst.IN0
+A => inst2.IN0
+B => inst.IN1
+B => inst2.IN1
+P <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|alu4Bit|conditional_inverter:inst
+Dout[0] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+Dout[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+Dout[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+Dout[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+Invert_Signal => inst.IN0
+Invert_Signal => inst2.IN0
+Invert_Signal => inst3.IN0
+Invert_Signal => inst4.IN0
+Din[0] => inst.IN1
+Din[1] => inst2.IN1
+Din[2] => inst3.IN1
+Din[3] => inst4.IN1
+
+
+|alu4Bit|Selector:inst6
+SelectorResult[0] <= mux1bit:inst.MuxOut
+SelectorResult[1] <= mux1bit:inst1.MuxOut
+SelectorResult[2] <= mux1bit:inst2.MuxOut
+SelectorResult[3] <= mux1bit:inst3.MuxOut
+AdderResult[0] => mux1bit:inst.IN0
+AdderResult[1] => mux1bit:inst1.IN0
+AdderResult[2] => mux1bit:inst2.IN0
+AdderResult[3] => mux1bit:inst3.IN0
+NandResult[0] => mux1bit:inst.IN1
+NandResult[1] => mux1bit:inst1.IN1
+NandResult[2] => mux1bit:inst2.IN1
+NandResult[3] => mux1bit:inst3.IN1
+OrResult[0] => mux1bit:inst.IN2
+OrResult[1] => mux1bit:inst1.IN2
+OrResult[2] => mux1bit:inst2.IN2
+OrResult[3] => mux1bit:inst3.IN2
+XorResult[0] => mux1bit:inst.IN3
+XorResult[1] => mux1bit:inst1.IN3
+XorResult[2] => mux1bit:inst2.IN3
+XorResult[3] => mux1bit:inst3.IN3
+AluControl[0] => mux1bit:inst.Sel[0]
+AluControl[0] => mux1bit:inst1.Sel[0]
+AluControl[0] => mux1bit:inst2.Sel[0]
+AluControl[0] => mux1bit:inst3.Sel[0]
+AluControl[1] => mux1bit:inst.Sel[1]
+AluControl[1] => mux1bit:inst1.Sel[1]
+AluControl[1] => mux1bit:inst2.Sel[1]
+AluControl[1] => mux1bit:inst3.Sel[1]
+AluControl[2] => mux1bit:inst.Sel[2]
+AluControl[2] => mux1bit:inst1.Sel[2]
+AluControl[2] => mux1bit:inst2.Sel[2]
+AluControl[2] => mux1bit:inst3.Sel[2]
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst
+MuxOut <= 74151:inst.Y
+Sel[0] => 74151:inst.A
+Sel[1] => 74151:inst.B
+Sel[2] => 74151:inst.C
+IN0 => 74151:inst.D0
+IN0 => 74151:inst.D1
+IN3 => 74151:inst.D4
+IN2 => 74151:inst.D3
+IN1 => 74151:inst.D2
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst|74151:inst
+c => f74151:sub.c
+b => f74151:sub.b
+a => f74151:sub.a
+d[0] => f74151:sub.d[0]
+d[1] => f74151:sub.d[1]
+d[2] => f74151:sub.d[2]
+d[3] => f74151:sub.d[3]
+d[4] => f74151:sub.d[4]
+d[5] => ~NO_FANOUT~
+d[6] => ~NO_FANOUT~
+d[7] => ~NO_FANOUT~
+gn => f74151:sub.gn
+y <= f74151:sub.y
+wn <= f74151:sub.wn
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst|74151:inst|f74151:sub
+WN <= 85.DB_MAX_OUTPUT_PORT_TYPE
+D0 => 59.IN0
+A => 19.IN0
+D1 => 60.IN0
+B => 17.IN0
+D2 => 61.IN0
+D3 => 62.IN0
+C => 16.IN0
+D4 => 63.IN0
+D5 => 64.IN0
+D6 => 65.IN0
+D7 => 66.IN0
+GN => 13.IN0
+y <= 82.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst1
+MuxOut <= 74151:inst.Y
+Sel[0] => 74151:inst.A
+Sel[1] => 74151:inst.B
+Sel[2] => 74151:inst.C
+IN0 => 74151:inst.D0
+IN0 => 74151:inst.D1
+IN3 => 74151:inst.D4
+IN2 => 74151:inst.D3
+IN1 => 74151:inst.D2
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst1|74151:inst
+c => f74151:sub.c
+b => f74151:sub.b
+a => f74151:sub.a
+d[0] => f74151:sub.d[0]
+d[1] => f74151:sub.d[1]
+d[2] => f74151:sub.d[2]
+d[3] => f74151:sub.d[3]
+d[4] => f74151:sub.d[4]
+d[5] => ~NO_FANOUT~
+d[6] => ~NO_FANOUT~
+d[7] => ~NO_FANOUT~
+gn => f74151:sub.gn
+y <= f74151:sub.y
+wn <= f74151:sub.wn
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst1|74151:inst|f74151:sub
+WN <= 85.DB_MAX_OUTPUT_PORT_TYPE
+D0 => 59.IN0
+A => 19.IN0
+D1 => 60.IN0
+B => 17.IN0
+D2 => 61.IN0
+D3 => 62.IN0
+C => 16.IN0
+D4 => 63.IN0
+D5 => 64.IN0
+D6 => 65.IN0
+D7 => 66.IN0
+GN => 13.IN0
+y <= 82.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst2
+MuxOut <= 74151:inst.Y
+Sel[0] => 74151:inst.A
+Sel[1] => 74151:inst.B
+Sel[2] => 74151:inst.C
+IN0 => 74151:inst.D0
+IN0 => 74151:inst.D1
+IN3 => 74151:inst.D4
+IN2 => 74151:inst.D3
+IN1 => 74151:inst.D2
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst2|74151:inst
+c => f74151:sub.c
+b => f74151:sub.b
+a => f74151:sub.a
+d[0] => f74151:sub.d[0]
+d[1] => f74151:sub.d[1]
+d[2] => f74151:sub.d[2]
+d[3] => f74151:sub.d[3]
+d[4] => f74151:sub.d[4]
+d[5] => ~NO_FANOUT~
+d[6] => ~NO_FANOUT~
+d[7] => ~NO_FANOUT~
+gn => f74151:sub.gn
+y <= f74151:sub.y
+wn <= f74151:sub.wn
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst2|74151:inst|f74151:sub
+WN <= 85.DB_MAX_OUTPUT_PORT_TYPE
+D0 => 59.IN0
+A => 19.IN0
+D1 => 60.IN0
+B => 17.IN0
+D2 => 61.IN0
+D3 => 62.IN0
+C => 16.IN0
+D4 => 63.IN0
+D5 => 64.IN0
+D6 => 65.IN0
+D7 => 66.IN0
+GN => 13.IN0
+y <= 82.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst3
+MuxOut <= 74151:inst.Y
+Sel[0] => 74151:inst.A
+Sel[1] => 74151:inst.B
+Sel[2] => 74151:inst.C
+IN0 => 74151:inst.D0
+IN0 => 74151:inst.D1
+IN3 => 74151:inst.D4
+IN2 => 74151:inst.D3
+IN1 => 74151:inst.D2
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst3|74151:inst
+c => f74151:sub.c
+b => f74151:sub.b
+a => f74151:sub.a
+d[0] => f74151:sub.d[0]
+d[1] => f74151:sub.d[1]
+d[2] => f74151:sub.d[2]
+d[3] => f74151:sub.d[3]
+d[4] => f74151:sub.d[4]
+d[5] => ~NO_FANOUT~
+d[6] => ~NO_FANOUT~
+d[7] => ~NO_FANOUT~
+gn => f74151:sub.gn
+y <= f74151:sub.y
+wn <= f74151:sub.wn
+
+
+|alu4Bit|Selector:inst6|mux1bit:inst3|74151:inst|f74151:sub
+WN <= 85.DB_MAX_OUTPUT_PORT_TYPE
+D0 => 59.IN0
+A => 19.IN0
+D1 => 60.IN0
+B => 17.IN0
+D2 => 61.IN0
+D3 => 62.IN0
+C => 16.IN0
+D4 => 63.IN0
+D5 => 64.IN0
+D6 => 65.IN0
+D7 => 66.IN0
+GN => 13.IN0
+y <= 82.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|alu4Bit|nand4bit:inst3
+OUT[0] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+OUT[1] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+OUT[2] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+OUT[3] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+B[0] => inst.IN0
+B[1] => inst1.IN0
+B[2] => inst2.IN0
+B[3] => inst3.IN0
+A[0] => inst.IN1
+A[1] => inst1.IN1
+A[2] => inst2.IN1
+A[3] => inst3.IN1
+
+
+|alu4Bit|or4bit:inst4
+OUT[0] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+OUT[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+OUT[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+OUT[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+B[0] => inst.IN0
+B[1] => inst2.IN0
+B[2] => inst3.IN0
+B[3] => inst4.IN0
+A[0] => inst.IN1
+A[1] => inst2.IN1
+A[2] => inst3.IN1
+A[3] => inst4.IN1
+
+
+|alu4Bit|xor4bit:inst5
+OUT[0] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+OUT[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+OUT[2] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+OUT[3] <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+A[0] => inst.IN0
+A[1] => inst2.IN0
+A[2] => inst3.IN0
+A[3] => inst4.IN0
+B[0] => inst.IN1
+B[1] => inst2.IN1
+B[2] => inst3.IN1
+B[3] => inst4.IN1
+
+

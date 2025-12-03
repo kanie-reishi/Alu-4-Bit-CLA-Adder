@@ -1,0 +1,534 @@
+TimeQuest Timing Analyzer report for alu4Bit
+Wed Dec 03 20:43:27 2025
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Propagation Delay
+ 12. Minimum Propagation Delay
+ 13. Fast Model Setup Summary
+ 14. Fast Model Hold Summary
+ 15. Fast Model Recovery Summary
+ 16. Fast Model Removal Summary
+ 17. Fast Model Minimum Pulse Width Summary
+ 18. Propagation Delay
+ 19. Minimum Propagation Delay
+ 20. Multicorner Timing Analysis Summary
+ 21. Progagation Delay
+ 22. Minimum Progagation Delay
+ 23. Clock Transfers
+ 24. Report TCCS
+ 25. Report RSKM
+ 26. Unconstrained Paths
+ 27. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; alu4Bit                                                           ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C70F896C6                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 8      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
+----------
+; Clocks ;
+----------
+No clocks to report.
+
+
+---------------------------
+; Slow Model Fmax Summary ;
+---------------------------
+No paths to report.
+
+
+----------------------------
+; Slow Model Setup Summary ;
+----------------------------
+No paths to report.
+
+
+---------------------------
+; Slow Model Hold Summary ;
+---------------------------
+No paths to report.
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
+------------------------------------------
+; Slow Model Minimum Pulse Width Summary ;
+------------------------------------------
+No paths to report.
+
+
++------------------------------------------------------------------+
+; Propagation Delay                                                ;
++---------------+--------------+--------+--------+--------+--------+
+; Input Port    ; Output Port  ; RR     ; RF     ; FR     ; FF     ;
++---------------+--------------+--------+--------+--------+--------+
+; A[0]          ; AluResult[0] ; 10.772 ; 10.772 ; 10.772 ; 10.772 ;
+; A[0]          ; AluResult[1] ; 10.817 ; 10.817 ; 10.817 ; 10.817 ;
+; A[0]          ; AluResult[2] ; 11.966 ; 11.966 ; 11.966 ; 11.966 ;
+; A[0]          ; AluResult[3] ; 12.409 ; 12.409 ; 12.409 ; 12.409 ;
+; A[0]          ; CarryFlag    ; 11.197 ;        ;        ; 11.197 ;
+; A[1]          ; AluResult[1] ; 10.587 ; 10.587 ; 10.587 ; 10.587 ;
+; A[1]          ; AluResult[2] ; 11.754 ; 11.754 ; 11.754 ; 11.754 ;
+; A[1]          ; AluResult[3] ; 12.469 ; 12.469 ; 12.469 ; 12.469 ;
+; A[1]          ; CarryFlag    ; 11.257 ; 11.257 ; 11.257 ; 11.257 ;
+; A[2]          ; AluResult[2] ; 11.615 ; 11.615 ; 11.615 ; 11.615 ;
+; A[2]          ; AluResult[3] ; 12.612 ; 12.612 ; 12.612 ; 12.612 ;
+; A[2]          ; CarryFlag    ; 11.400 ; 11.400 ; 11.400 ; 11.400 ;
+; A[3]          ; AluResult[3] ; 6.206  ; 6.206  ; 6.206  ; 6.206  ;
+; A[3]          ; CarryFlag    ; 5.557  ;        ;        ; 5.557  ;
+; AluControl[0] ; AluResult[0] ; 6.402  ; 6.402  ; 6.402  ; 6.402  ;
+; AluControl[0] ; AluResult[1] ; 7.040  ; 7.040  ; 7.040  ; 7.040  ;
+; AluControl[0] ; AluResult[2] ; 8.127  ; 8.127  ; 8.127  ; 8.127  ;
+; AluControl[0] ; AluResult[3] ; 8.751  ; 8.751  ; 8.751  ; 8.751  ;
+; AluControl[0] ; CarryFlag    ; 7.539  ; 7.539  ; 7.539  ; 7.539  ;
+; AluControl[1] ; AluResult[0] ; 10.360 ; 10.360 ; 10.360 ; 10.360 ;
+; AluControl[1] ; AluResult[1] ; 11.309 ; 11.261 ; 11.261 ; 11.309 ;
+; AluControl[1] ; AluResult[2] ; 11.057 ; 11.057 ; 11.057 ; 11.057 ;
+; AluControl[1] ; AluResult[3] ; 11.253 ; 11.253 ; 11.253 ; 11.253 ;
+; AluControl[2] ; AluResult[0] ; 10.381 ; 10.381 ; 10.381 ; 10.381 ;
+; AluControl[2] ; AluResult[1] ; 11.347 ; 11.395 ; 11.395 ; 11.347 ;
+; AluControl[2] ; AluResult[2] ; 11.009 ; 11.009 ; 11.009 ; 11.009 ;
+; AluControl[2] ; AluResult[3] ; 11.339 ; 11.339 ; 11.339 ; 11.339 ;
+; B[0]          ; AluResult[0] ; 11.114 ; 11.114 ; 11.114 ; 11.114 ;
+; B[0]          ; AluResult[1] ; 10.856 ; 10.856 ; 10.856 ; 10.856 ;
+; B[0]          ; AluResult[2] ; 12.008 ; 12.008 ; 12.008 ; 12.008 ;
+; B[0]          ; AluResult[3] ; 12.448 ; 12.448 ; 12.448 ; 12.448 ;
+; B[0]          ; CarryFlag    ; 11.236 ; 11.236 ; 11.236 ; 11.236 ;
+; B[1]          ; AluResult[1] ; 10.594 ; 10.594 ; 10.594 ; 10.594 ;
+; B[1]          ; AluResult[2] ; 11.761 ; 11.761 ; 11.761 ; 11.761 ;
+; B[1]          ; AluResult[3] ; 12.476 ; 12.476 ; 12.476 ; 12.476 ;
+; B[1]          ; CarryFlag    ; 11.264 ; 11.264 ; 11.264 ; 11.264 ;
+; B[2]          ; AluResult[2] ; 11.481 ; 11.481 ; 11.481 ; 11.481 ;
+; B[2]          ; AluResult[3] ; 12.478 ; 12.478 ; 12.478 ; 12.478 ;
+; B[2]          ; CarryFlag    ; 11.266 ; 11.266 ; 11.266 ; 11.266 ;
+; B[3]          ; AluResult[3] ; 10.729 ; 10.729 ; 10.729 ; 10.729 ;
+; B[3]          ; CarryFlag    ; 10.034 ; 10.034 ; 10.034 ; 10.034 ;
++---------------+--------------+--------+--------+--------+--------+
+
+
++------------------------------------------------------------------+
+; Minimum Propagation Delay                                        ;
++---------------+--------------+--------+--------+--------+--------+
+; Input Port    ; Output Port  ; RR     ; RF     ; FR     ; FF     ;
++---------------+--------------+--------+--------+--------+--------+
+; A[0]          ; AluResult[0] ; 9.707  ; 9.707  ; 9.707  ; 9.707  ;
+; A[0]          ; AluResult[1] ; 10.817 ; 10.817 ; 10.817 ; 10.817 ;
+; A[0]          ; AluResult[2] ; 11.966 ; 11.966 ; 11.966 ; 11.966 ;
+; A[0]          ; AluResult[3] ; 12.409 ; 12.409 ; 12.409 ; 12.409 ;
+; A[0]          ; CarryFlag    ; 11.197 ;        ;        ; 11.197 ;
+; A[1]          ; AluResult[1] ; 10.120 ; 10.120 ; 10.120 ; 10.120 ;
+; A[1]          ; AluResult[2] ; 11.558 ; 11.558 ; 11.558 ; 11.558 ;
+; A[1]          ; AluResult[3] ; 12.280 ; 12.280 ; 12.280 ; 12.280 ;
+; A[1]          ; CarryFlag    ; 11.068 ; 11.257 ; 11.257 ; 11.068 ;
+; A[2]          ; AluResult[2] ; 9.189  ; 9.189  ; 9.189  ; 9.189  ;
+; A[2]          ; AluResult[3] ; 11.561 ; 11.561 ; 11.561 ; 11.561 ;
+; A[2]          ; CarryFlag    ; 10.345 ; 11.400 ; 11.400 ; 10.345 ;
+; A[3]          ; AluResult[3] ; 6.206  ; 6.206  ; 6.206  ; 6.206  ;
+; A[3]          ; CarryFlag    ; 5.557  ;        ;        ; 5.557  ;
+; AluControl[0] ; AluResult[0] ; 6.402  ; 6.402  ; 6.402  ; 6.402  ;
+; AluControl[0] ; AluResult[1] ; 6.714  ; 5.735  ; 5.735  ; 6.714  ;
+; AluControl[0] ; AluResult[2] ; 6.977  ; 6.977  ; 6.977  ; 6.977  ;
+; AluControl[0] ; AluResult[3] ; 6.140  ; 6.140  ; 6.140  ; 6.140  ;
+; AluControl[0] ; CarryFlag    ; 6.145  ; 6.145  ; 6.145  ; 6.145  ;
+; AluControl[1] ; AluResult[0] ; 10.295 ; 10.295 ; 10.295 ; 10.295 ;
+; AluControl[1] ; AluResult[1] ; 10.090 ; 10.090 ; 10.090 ; 10.090 ;
+; AluControl[1] ; AluResult[2] ; 10.388 ; 10.388 ; 10.388 ; 10.388 ;
+; AluControl[1] ; AluResult[3] ; 10.306 ; 10.306 ; 10.306 ; 10.306 ;
+; AluControl[2] ; AluResult[0] ; 10.306 ; 10.306 ; 10.306 ; 10.306 ;
+; AluControl[2] ; AluResult[1] ; 10.746 ; 10.746 ; 10.746 ; 10.746 ;
+; AluControl[2] ; AluResult[2] ; 10.474 ; 10.474 ; 10.474 ; 10.474 ;
+; AluControl[2] ; AluResult[3] ; 10.392 ; 10.392 ; 10.392 ; 10.392 ;
+; B[0]          ; AluResult[0] ; 9.747  ; 9.747  ; 9.747  ; 9.747  ;
+; B[0]          ; AluResult[1] ; 10.856 ; 10.856 ; 10.856 ; 10.856 ;
+; B[0]          ; AluResult[2] ; 12.008 ; 12.008 ; 12.008 ; 12.008 ;
+; B[0]          ; AluResult[3] ; 12.448 ; 12.448 ; 12.448 ; 12.448 ;
+; B[0]          ; CarryFlag    ; 11.236 ; 11.236 ; 11.236 ; 11.236 ;
+; B[1]          ; AluResult[1] ; 9.953  ; 9.953  ; 9.953  ; 9.953  ;
+; B[1]          ; AluResult[2] ; 11.559 ; 11.559 ; 11.559 ; 11.559 ;
+; B[1]          ; AluResult[3] ; 12.281 ; 12.281 ; 12.281 ; 12.281 ;
+; B[1]          ; CarryFlag    ; 11.069 ; 11.069 ; 11.069 ; 11.069 ;
+; B[2]          ; AluResult[2] ; 9.320  ; 9.320  ; 9.320  ; 9.320  ;
+; B[2]          ; AluResult[3] ; 11.427 ; 11.427 ; 11.427 ; 11.427 ;
+; B[2]          ; CarryFlag    ; 10.211 ; 10.211 ; 10.211 ; 10.211 ;
+; B[3]          ; AluResult[3] ; 10.337 ; 10.337 ; 10.337 ; 10.337 ;
+; B[3]          ; CarryFlag    ; 10.034 ; 10.034 ; 10.034 ; 10.034 ;
++---------------+--------------+--------+--------+--------+--------+
+
+
+----------------------------
+; Fast Model Setup Summary ;
+----------------------------
+No paths to report.
+
+
+---------------------------
+; Fast Model Hold Summary ;
+---------------------------
+No paths to report.
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
+------------------------------------------
+; Fast Model Minimum Pulse Width Summary ;
+------------------------------------------
+No paths to report.
+
+
++--------------------------------------------------------------+
+; Propagation Delay                                            ;
++---------------+--------------+-------+-------+-------+-------+
+; Input Port    ; Output Port  ; RR    ; RF    ; FR    ; FF    ;
++---------------+--------------+-------+-------+-------+-------+
+; A[0]          ; AluResult[0] ; 5.836 ; 5.836 ; 5.836 ; 5.836 ;
+; A[0]          ; AluResult[1] ; 5.849 ; 5.849 ; 5.849 ; 5.849 ;
+; A[0]          ; AluResult[2] ; 6.348 ; 6.348 ; 6.348 ; 6.348 ;
+; A[0]          ; AluResult[3] ; 6.511 ; 6.511 ; 6.511 ; 6.511 ;
+; A[0]          ; CarryFlag    ; 6.029 ;       ;       ; 6.029 ;
+; A[1]          ; AluResult[1] ; 5.751 ; 5.751 ; 5.751 ; 5.751 ;
+; A[1]          ; AluResult[2] ; 6.253 ; 6.253 ; 6.253 ; 6.253 ;
+; A[1]          ; AluResult[3] ; 6.534 ; 6.534 ; 6.534 ; 6.534 ;
+; A[1]          ; CarryFlag    ; 6.052 ; 6.052 ; 6.052 ; 6.052 ;
+; A[2]          ; AluResult[2] ; 6.191 ; 6.191 ; 6.191 ; 6.191 ;
+; A[2]          ; AluResult[3] ; 6.601 ; 6.601 ; 6.601 ; 6.601 ;
+; A[2]          ; CarryFlag    ; 6.119 ; 6.119 ; 6.119 ; 6.119 ;
+; A[3]          ; AluResult[3] ; 3.129 ; 3.129 ; 3.129 ; 3.129 ;
+; A[3]          ; CarryFlag    ; 2.869 ;       ;       ; 2.869 ;
+; AluControl[0] ; AluResult[0] ; 3.225 ; 3.225 ; 3.225 ; 3.225 ;
+; AluControl[0] ; AluResult[1] ; 3.500 ; 3.500 ; 3.500 ; 3.500 ;
+; AluControl[0] ; AluResult[2] ; 3.973 ; 3.973 ; 3.973 ; 3.973 ;
+; AluControl[0] ; AluResult[3] ; 4.202 ; 4.202 ; 4.202 ; 4.202 ;
+; AluControl[0] ; CarryFlag    ; 3.720 ; 3.720 ; 3.720 ; 3.720 ;
+; AluControl[1] ; AluResult[0] ; 5.669 ; 5.669 ; 5.669 ; 5.669 ;
+; AluControl[1] ; AluResult[1] ; 6.083 ; 6.064 ; 6.064 ; 6.083 ;
+; AluControl[1] ; AluResult[2] ; 5.996 ; 5.996 ; 5.996 ; 5.996 ;
+; AluControl[1] ; AluResult[3] ; 6.059 ; 6.059 ; 6.059 ; 6.059 ;
+; AluControl[2] ; AluResult[0] ; 5.680 ; 5.680 ; 5.680 ; 5.680 ;
+; AluControl[2] ; AluResult[1] ; 6.084 ; 6.103 ; 6.103 ; 6.084 ;
+; AluControl[2] ; AluResult[2] ; 5.963 ; 5.963 ; 5.963 ; 5.963 ;
+; AluControl[2] ; AluResult[3] ; 6.079 ; 6.079 ; 6.079 ; 6.079 ;
+; B[0]          ; AluResult[0] ; 5.971 ; 5.971 ; 5.971 ; 5.971 ;
+; B[0]          ; AluResult[1] ; 5.859 ; 5.859 ; 5.859 ; 5.859 ;
+; B[0]          ; AluResult[2] ; 6.360 ; 6.360 ; 6.360 ; 6.360 ;
+; B[0]          ; AluResult[3] ; 6.521 ; 6.521 ; 6.521 ; 6.521 ;
+; B[0]          ; CarryFlag    ; 6.039 ; 6.039 ; 6.039 ; 6.039 ;
+; B[1]          ; AluResult[1] ; 5.743 ; 5.743 ; 5.743 ; 5.743 ;
+; B[1]          ; AluResult[2] ; 6.245 ; 6.245 ; 6.245 ; 6.245 ;
+; B[1]          ; AluResult[3] ; 6.526 ; 6.526 ; 6.526 ; 6.526 ;
+; B[1]          ; CarryFlag    ; 6.044 ; 6.044 ; 6.044 ; 6.044 ;
+; B[2]          ; AluResult[2] ; 6.137 ; 6.137 ; 6.137 ; 6.137 ;
+; B[2]          ; AluResult[3] ; 6.547 ; 6.547 ; 6.547 ; 6.547 ;
+; B[2]          ; CarryFlag    ; 6.065 ; 6.065 ; 6.065 ; 6.065 ;
+; B[3]          ; AluResult[3] ; 5.783 ; 5.783 ; 5.783 ; 5.783 ;
+; B[3]          ; CarryFlag    ; 5.512 ; 5.512 ; 5.512 ; 5.512 ;
++---------------+--------------+-------+-------+-------+-------+
+
+
++--------------------------------------------------------------+
+; Minimum Propagation Delay                                    ;
++---------------+--------------+-------+-------+-------+-------+
+; Input Port    ; Output Port  ; RR    ; RF    ; FR    ; FF    ;
++---------------+--------------+-------+-------+-------+-------+
+; A[0]          ; AluResult[0] ; 5.385 ; 5.385 ; 5.385 ; 5.385 ;
+; A[0]          ; AluResult[1] ; 5.849 ; 5.849 ; 5.849 ; 5.849 ;
+; A[0]          ; AluResult[2] ; 6.348 ; 6.348 ; 6.348 ; 6.348 ;
+; A[0]          ; AluResult[3] ; 6.511 ; 6.511 ; 6.511 ; 6.511 ;
+; A[0]          ; CarryFlag    ; 6.029 ;       ;       ; 6.029 ;
+; A[1]          ; AluResult[1] ; 5.554 ; 5.554 ; 5.554 ; 5.554 ;
+; A[1]          ; AluResult[2] ; 6.167 ; 6.167 ; 6.167 ; 6.167 ;
+; A[1]          ; AluResult[3] ; 6.453 ; 6.453 ; 6.453 ; 6.453 ;
+; A[1]          ; CarryFlag    ; 5.971 ; 6.052 ; 6.052 ; 5.971 ;
+; A[2]          ; AluResult[2] ; 5.166 ; 5.166 ; 5.166 ; 5.166 ;
+; A[2]          ; AluResult[3] ; 6.144 ; 6.144 ; 6.144 ; 6.144 ;
+; A[2]          ; CarryFlag    ; 5.660 ; 6.119 ; 6.119 ; 5.660 ;
+; A[3]          ; AluResult[3] ; 3.129 ; 3.129 ; 3.129 ; 3.129 ;
+; A[3]          ; CarryFlag    ; 2.869 ;       ;       ; 2.869 ;
+; AluControl[0] ; AluResult[0] ; 3.225 ; 3.225 ; 3.225 ; 3.225 ;
+; AluControl[0] ; AluResult[1] ; 3.362 ; 2.941 ; 2.941 ; 3.362 ;
+; AluControl[0] ; AluResult[2] ; 3.478 ; 3.478 ; 3.478 ; 3.478 ;
+; AluControl[0] ; AluResult[3] ; 3.104 ; 3.104 ; 3.104 ; 3.104 ;
+; AluControl[0] ; CarryFlag    ; 3.123 ; 3.123 ; 3.123 ; 3.123 ;
+; AluControl[1] ; AluResult[0] ; 5.660 ; 5.660 ; 5.660 ; 5.660 ;
+; AluControl[1] ; AluResult[1] ; 5.556 ; 5.556 ; 5.556 ; 5.556 ;
+; AluControl[1] ; AluResult[2] ; 5.709 ; 5.709 ; 5.709 ; 5.709 ;
+; AluControl[1] ; AluResult[3] ; 5.654 ; 5.654 ; 5.654 ; 5.654 ;
+; AluControl[2] ; AluResult[0] ; 5.650 ; 5.650 ; 5.650 ; 5.650 ;
+; AluControl[2] ; AluResult[1] ; 5.847 ; 5.847 ; 5.847 ; 5.847 ;
+; AluControl[2] ; AluResult[2] ; 5.729 ; 5.729 ; 5.729 ; 5.729 ;
+; AluControl[2] ; AluResult[3] ; 5.674 ; 5.674 ; 5.674 ; 5.674 ;
+; B[0]          ; AluResult[0] ; 5.391 ; 5.391 ; 5.391 ; 5.391 ;
+; B[0]          ; AluResult[1] ; 5.859 ; 5.859 ; 5.859 ; 5.859 ;
+; B[0]          ; AluResult[2] ; 6.360 ; 6.360 ; 6.360 ; 6.360 ;
+; B[0]          ; AluResult[3] ; 6.521 ; 6.521 ; 6.521 ; 6.521 ;
+; B[0]          ; CarryFlag    ; 6.039 ; 6.039 ; 6.039 ; 6.039 ;
+; B[1]          ; AluResult[1] ; 5.467 ; 5.467 ; 5.467 ; 5.467 ;
+; B[1]          ; AluResult[2] ; 6.149 ; 6.149 ; 6.149 ; 6.149 ;
+; B[1]          ; AluResult[3] ; 6.435 ; 6.435 ; 6.435 ; 6.435 ;
+; B[1]          ; CarryFlag    ; 5.953 ; 5.953 ; 5.953 ; 5.953 ;
+; B[2]          ; AluResult[2] ; 5.216 ; 5.216 ; 5.216 ; 5.216 ;
+; B[2]          ; AluResult[3] ; 6.083 ; 6.083 ; 6.083 ; 6.083 ;
+; B[2]          ; CarryFlag    ; 5.599 ; 5.599 ; 5.599 ; 5.599 ;
+; B[3]          ; AluResult[3] ; 5.637 ; 5.637 ; 5.637 ; 5.637 ;
+; B[3]          ; CarryFlag    ; 5.512 ; 5.512 ; 5.512 ; 5.512 ;
++---------------+--------------+-------+-------+-------+-------+
+
+
++----------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                        ;
++------------------+-------+------+----------+---------+---------------------+
+; Clock            ; Setup ; Hold ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+-------+------+----------+---------+---------------------+
+; Worst-case Slack ; N/A   ; N/A  ; N/A      ; N/A     ; N/A                 ;
+; Design-wide TNS  ; 0.0   ; 0.0  ; 0.0      ; 0.0     ; 0.0                 ;
++------------------+-------+------+----------+---------+---------------------+
+
+
++------------------------------------------------------------------+
+; Progagation Delay                                                ;
++---------------+--------------+--------+--------+--------+--------+
+; Input Port    ; Output Port  ; RR     ; RF     ; FR     ; FF     ;
++---------------+--------------+--------+--------+--------+--------+
+; A[0]          ; AluResult[0] ; 10.772 ; 10.772 ; 10.772 ; 10.772 ;
+; A[0]          ; AluResult[1] ; 10.817 ; 10.817 ; 10.817 ; 10.817 ;
+; A[0]          ; AluResult[2] ; 11.966 ; 11.966 ; 11.966 ; 11.966 ;
+; A[0]          ; AluResult[3] ; 12.409 ; 12.409 ; 12.409 ; 12.409 ;
+; A[0]          ; CarryFlag    ; 11.197 ;        ;        ; 11.197 ;
+; A[1]          ; AluResult[1] ; 10.587 ; 10.587 ; 10.587 ; 10.587 ;
+; A[1]          ; AluResult[2] ; 11.754 ; 11.754 ; 11.754 ; 11.754 ;
+; A[1]          ; AluResult[3] ; 12.469 ; 12.469 ; 12.469 ; 12.469 ;
+; A[1]          ; CarryFlag    ; 11.257 ; 11.257 ; 11.257 ; 11.257 ;
+; A[2]          ; AluResult[2] ; 11.615 ; 11.615 ; 11.615 ; 11.615 ;
+; A[2]          ; AluResult[3] ; 12.612 ; 12.612 ; 12.612 ; 12.612 ;
+; A[2]          ; CarryFlag    ; 11.400 ; 11.400 ; 11.400 ; 11.400 ;
+; A[3]          ; AluResult[3] ; 6.206  ; 6.206  ; 6.206  ; 6.206  ;
+; A[3]          ; CarryFlag    ; 5.557  ;        ;        ; 5.557  ;
+; AluControl[0] ; AluResult[0] ; 6.402  ; 6.402  ; 6.402  ; 6.402  ;
+; AluControl[0] ; AluResult[1] ; 7.040  ; 7.040  ; 7.040  ; 7.040  ;
+; AluControl[0] ; AluResult[2] ; 8.127  ; 8.127  ; 8.127  ; 8.127  ;
+; AluControl[0] ; AluResult[3] ; 8.751  ; 8.751  ; 8.751  ; 8.751  ;
+; AluControl[0] ; CarryFlag    ; 7.539  ; 7.539  ; 7.539  ; 7.539  ;
+; AluControl[1] ; AluResult[0] ; 10.360 ; 10.360 ; 10.360 ; 10.360 ;
+; AluControl[1] ; AluResult[1] ; 11.309 ; 11.261 ; 11.261 ; 11.309 ;
+; AluControl[1] ; AluResult[2] ; 11.057 ; 11.057 ; 11.057 ; 11.057 ;
+; AluControl[1] ; AluResult[3] ; 11.253 ; 11.253 ; 11.253 ; 11.253 ;
+; AluControl[2] ; AluResult[0] ; 10.381 ; 10.381 ; 10.381 ; 10.381 ;
+; AluControl[2] ; AluResult[1] ; 11.347 ; 11.395 ; 11.395 ; 11.347 ;
+; AluControl[2] ; AluResult[2] ; 11.009 ; 11.009 ; 11.009 ; 11.009 ;
+; AluControl[2] ; AluResult[3] ; 11.339 ; 11.339 ; 11.339 ; 11.339 ;
+; B[0]          ; AluResult[0] ; 11.114 ; 11.114 ; 11.114 ; 11.114 ;
+; B[0]          ; AluResult[1] ; 10.856 ; 10.856 ; 10.856 ; 10.856 ;
+; B[0]          ; AluResult[2] ; 12.008 ; 12.008 ; 12.008 ; 12.008 ;
+; B[0]          ; AluResult[3] ; 12.448 ; 12.448 ; 12.448 ; 12.448 ;
+; B[0]          ; CarryFlag    ; 11.236 ; 11.236 ; 11.236 ; 11.236 ;
+; B[1]          ; AluResult[1] ; 10.594 ; 10.594 ; 10.594 ; 10.594 ;
+; B[1]          ; AluResult[2] ; 11.761 ; 11.761 ; 11.761 ; 11.761 ;
+; B[1]          ; AluResult[3] ; 12.476 ; 12.476 ; 12.476 ; 12.476 ;
+; B[1]          ; CarryFlag    ; 11.264 ; 11.264 ; 11.264 ; 11.264 ;
+; B[2]          ; AluResult[2] ; 11.481 ; 11.481 ; 11.481 ; 11.481 ;
+; B[2]          ; AluResult[3] ; 12.478 ; 12.478 ; 12.478 ; 12.478 ;
+; B[2]          ; CarryFlag    ; 11.266 ; 11.266 ; 11.266 ; 11.266 ;
+; B[3]          ; AluResult[3] ; 10.729 ; 10.729 ; 10.729 ; 10.729 ;
+; B[3]          ; CarryFlag    ; 10.034 ; 10.034 ; 10.034 ; 10.034 ;
++---------------+--------------+--------+--------+--------+--------+
+
+
++--------------------------------------------------------------+
+; Minimum Progagation Delay                                    ;
++---------------+--------------+-------+-------+-------+-------+
+; Input Port    ; Output Port  ; RR    ; RF    ; FR    ; FF    ;
++---------------+--------------+-------+-------+-------+-------+
+; A[0]          ; AluResult[0] ; 5.385 ; 5.385 ; 5.385 ; 5.385 ;
+; A[0]          ; AluResult[1] ; 5.849 ; 5.849 ; 5.849 ; 5.849 ;
+; A[0]          ; AluResult[2] ; 6.348 ; 6.348 ; 6.348 ; 6.348 ;
+; A[0]          ; AluResult[3] ; 6.511 ; 6.511 ; 6.511 ; 6.511 ;
+; A[0]          ; CarryFlag    ; 6.029 ;       ;       ; 6.029 ;
+; A[1]          ; AluResult[1] ; 5.554 ; 5.554 ; 5.554 ; 5.554 ;
+; A[1]          ; AluResult[2] ; 6.167 ; 6.167 ; 6.167 ; 6.167 ;
+; A[1]          ; AluResult[3] ; 6.453 ; 6.453 ; 6.453 ; 6.453 ;
+; A[1]          ; CarryFlag    ; 5.971 ; 6.052 ; 6.052 ; 5.971 ;
+; A[2]          ; AluResult[2] ; 5.166 ; 5.166 ; 5.166 ; 5.166 ;
+; A[2]          ; AluResult[3] ; 6.144 ; 6.144 ; 6.144 ; 6.144 ;
+; A[2]          ; CarryFlag    ; 5.660 ; 6.119 ; 6.119 ; 5.660 ;
+; A[3]          ; AluResult[3] ; 3.129 ; 3.129 ; 3.129 ; 3.129 ;
+; A[3]          ; CarryFlag    ; 2.869 ;       ;       ; 2.869 ;
+; AluControl[0] ; AluResult[0] ; 3.225 ; 3.225 ; 3.225 ; 3.225 ;
+; AluControl[0] ; AluResult[1] ; 3.362 ; 2.941 ; 2.941 ; 3.362 ;
+; AluControl[0] ; AluResult[2] ; 3.478 ; 3.478 ; 3.478 ; 3.478 ;
+; AluControl[0] ; AluResult[3] ; 3.104 ; 3.104 ; 3.104 ; 3.104 ;
+; AluControl[0] ; CarryFlag    ; 3.123 ; 3.123 ; 3.123 ; 3.123 ;
+; AluControl[1] ; AluResult[0] ; 5.660 ; 5.660 ; 5.660 ; 5.660 ;
+; AluControl[1] ; AluResult[1] ; 5.556 ; 5.556 ; 5.556 ; 5.556 ;
+; AluControl[1] ; AluResult[2] ; 5.709 ; 5.709 ; 5.709 ; 5.709 ;
+; AluControl[1] ; AluResult[3] ; 5.654 ; 5.654 ; 5.654 ; 5.654 ;
+; AluControl[2] ; AluResult[0] ; 5.650 ; 5.650 ; 5.650 ; 5.650 ;
+; AluControl[2] ; AluResult[1] ; 5.847 ; 5.847 ; 5.847 ; 5.847 ;
+; AluControl[2] ; AluResult[2] ; 5.729 ; 5.729 ; 5.729 ; 5.729 ;
+; AluControl[2] ; AluResult[3] ; 5.674 ; 5.674 ; 5.674 ; 5.674 ;
+; B[0]          ; AluResult[0] ; 5.391 ; 5.391 ; 5.391 ; 5.391 ;
+; B[0]          ; AluResult[1] ; 5.859 ; 5.859 ; 5.859 ; 5.859 ;
+; B[0]          ; AluResult[2] ; 6.360 ; 6.360 ; 6.360 ; 6.360 ;
+; B[0]          ; AluResult[3] ; 6.521 ; 6.521 ; 6.521 ; 6.521 ;
+; B[0]          ; CarryFlag    ; 6.039 ; 6.039 ; 6.039 ; 6.039 ;
+; B[1]          ; AluResult[1] ; 5.467 ; 5.467 ; 5.467 ; 5.467 ;
+; B[1]          ; AluResult[2] ; 6.149 ; 6.149 ; 6.149 ; 6.149 ;
+; B[1]          ; AluResult[3] ; 6.435 ; 6.435 ; 6.435 ; 6.435 ;
+; B[1]          ; CarryFlag    ; 5.953 ; 5.953 ; 5.953 ; 5.953 ;
+; B[2]          ; AluResult[2] ; 5.216 ; 5.216 ; 5.216 ; 5.216 ;
+; B[2]          ; AluResult[3] ; 6.083 ; 6.083 ; 6.083 ; 6.083 ;
+; B[2]          ; CarryFlag    ; 5.599 ; 5.599 ; 5.599 ; 5.599 ;
+; B[3]          ; AluResult[3] ; 5.637 ; 5.637 ; 5.637 ; 5.637 ;
+; B[3]          ; CarryFlag    ; 5.512 ; 5.512 ; 5.512 ; 5.512 ;
++---------------+--------------+-------+-------+-------+-------+
+
+
+-------------------
+; Clock Transfers ;
+-------------------
+Nothing to report.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 11    ; 11   ;
+; Unconstrained Input Port Paths  ; 41    ; 41   ;
+; Unconstrained Output Ports      ; 5     ; 5    ;
+; Unconstrained Output Port Paths ; 41    ; 41   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Wed Dec 03 20:43:27 2025
+Info: Command: quartus_sta alu4Bit -c alu4Bit
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'alu4Bit.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332096): The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning (332068): No clocks defined in design.
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info (332159): No clocks to report
+Info: Analyzing Slow Model
+Info (332140): No fmax paths to report
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332140): No Minimum Pulse Width paths to report
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332096): The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning (332068): No clocks defined in design.
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332140): No Minimum Pulse Width paths to report
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 4543 megabytes
+    Info: Processing ended: Wed Dec 03 20:43:27 2025
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:01
+
+

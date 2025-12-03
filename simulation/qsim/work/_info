@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dH:\Projects\Alu4bit\simulation\qsim
+valu4Bit
+Z1 !s100 QDW62oZhGT_0Bi3EnmNZV0
+Z2 IcE6MTXK[M3Ye468;IQeKn1
+Z3 VEQR;f:633DCJ?`c6hKohn0
+Z4 dH:\Projects\Alu4bit\simulation\qsim
+Z5 w1764770512
+Z6 8alu4Bit.vo
+Z7 Falu4Bit.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|alu4Bit.vo|
+Z10 o-work work -O0
+Z11 nalu4@bit
+!i10b 1
+!s85 0
+Z12 !s108 1764770513.322000
+Z13 !s107 alu4Bit.vo|
+!s101 -O0
+valu4Bit_vlg_check_tst
+!i10b 1
+Z14 !s100 1=CELC0FOoc93>D0A4iM90
+Z15 Ig8;R;]_z]GJ;COXG_7TkK2
+Z16 VCWnD`1m7EgZGALVoO9ZSJ2
+R4
+R5
+Z17 8alu4Bit.vt
+Z18 Falu4Bit.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z19 !s108 1764770513.374000
+Z20 !s107 alu4Bit.vt|
+Z21 !s90 -work|work|alu4Bit.vt|
+!s101 -O0
+R10
+Z22 nalu4@bit_vlg_check_tst
+valu4Bit_vlg_sample_tst
+!i10b 1
+Z23 !s100 XDWXNnR]K8fiBh7^QCQo50
+Z24 I>^VX;9ILEDm6gNoBZ^IV12
+Z25 VSd7W1;aHZ3P6IB20NdXm`2
+R4
+R5
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+Z26 nalu4@bit_vlg_sample_tst
+valu4Bit_vlg_vec_tst
+!i10b 1
+Z27 !s100 0Gf1k7lXR`KBSLmdL=R542
+Z28 IJ0_XFPKiE<6LBV8llUKoM1
+Z29 V94>jl4kz`z?kX^jm;^0JQ2
+R4
+R5
+R17
+R18
+Z30 L0 236
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+Z31 nalu4@bit_vlg_vec_tst
